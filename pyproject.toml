@@ -1,0 +1,10 @@
+[project]
+name = "abi-selector-extract"
+version = "0.1.0"
+description = "Extract Ethereum function selectors and event topics from ABI JSON."
+requires-python = ">=3.10"
+authors = [{ name = "R. Hayes" }]
+dependencies = []
+
+[project.scripts]
+abiextract = "abi_extract:main"
